@@ -6,7 +6,7 @@ This project demonstrates a cloud-based Security Operations Center (SOC) impleme
 
 The goal was to simulate real-world attacks against a cloud workload, detect suspicious activity using logs, and perform incident response actions — all using AWS Free Tier resources.
 
----
+---.
 
 ## Architecture
 - AWS EC2 (public-facing Linux instance)
